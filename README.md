@@ -31,6 +31,11 @@ Applied machine learning, computer vision, classification, segmentation, and pre
 ### Data Analysis
 Exploratory analysis, business intelligence, dashboards, and evidence-based decision support.
 
+**HR & Workforce Analytics Dashboard**  
+Interactive exploration of employee headcount, payroll, salary medians, and distributions using 1,000 fictional employee records.
+
+[View live dashboard](https://sahar-business-analytics.streamlit.app/) · [View source code](https://github.com/sahar-eissa-phd/business-analytics-dashboard)
+
 ## Technical toolkit
 
 **AI & data**
@@ -60,4 +65,4 @@ Exploratory analysis, business intelligence, dashboards, and evidence-based deci
 
 I value clear problem formulation, thoughtful design, reproducible implementation, and honest evaluation. My goal is to make each project understandable, demonstrable, and useful beyond the code itself.
 
-<!-- Add individually verified project links and demos after review. Do not publish private contact details, credentials, or unreviewed project artifacts. -->
+<!-- Add individually verified projects and demos as they are completed. -->
